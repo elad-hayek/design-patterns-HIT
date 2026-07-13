@@ -1,1 +1,1 @@
-"# design-patterns-HIT" 
+# design-patterns-HIT 
